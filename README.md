@@ -1,12 +1,7 @@
 # Hi, I'm Bereket Tadiwos    
 
-## 🛠️ Tech Stack  
-- **Languages:** Java, JavaScript, TypeScript, Python, C++, Golang
-- **Frontend:** React, Next.js, Redux, TailwindCSS  
-- **Backend:** Node.js, NestJS, Express, Spring-boot, Gin
-- **Moblie:** Flutter, React Native
-- **Database:** Postgres, Mongo, redis, Mysql  
-- **Tools:** Git, Docker, Kubernetes
+## I build  
+
 
 ---
 
