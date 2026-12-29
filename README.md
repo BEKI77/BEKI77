@@ -1,5 +1,4 @@
 # Hi, I'm Bereket Tadiwos    
-i build
 
 
 ---
